@@ -2,10 +2,10 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>seguridad_ps4</name>
-  <version>0.0.0</version>
-  <description>TODO: Package description</description>
-  <maintainer email="joosee282@todo.todo">joosee282</maintainer>
-  <license>TODO: License declaration</license>
+  <version>1.0.0</version>
+  <description>ROS 2 Jazzy C++ safety supervisor for TurtleBot3 with autonomous collision braking and USB PS4 haptic feedback.</description>
+  <maintainer email="josemarialopezsanchez23@gmail.com">José María López Sánchez</maintainer>
+  <license>MIT</license>
 
   <buildtool_depend>ament_cmake</buildtool_depend>
 

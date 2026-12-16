@@ -1,0 +1,10 @@
+# ROS 2 / colcon build artifacts
+build/
+install/
+log/
+
+# C++ / IDE
+*.o
+*.so
+.vscode/
+.DS_Store
